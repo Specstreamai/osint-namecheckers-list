@@ -145,6 +145,7 @@ Tools you can use without installing anything — web and chat. Many show ads an
   - Email check on 493 sites without notifying the owner 👍; API and MCP server 👍; free preview, full reports paid.
 
 - [Reverse Username Search](https://reverseusernamesearch.com/) — Browser-based username checker that distinguishes public profile matches from sites it could not verify.
+- [SpecStream](https://specstream.ai): Live web data engine for cited web search, page extraction, and public corporate registry lookups.
 
 ## Branding
 
